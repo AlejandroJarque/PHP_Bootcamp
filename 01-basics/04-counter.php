@@ -8,9 +8,9 @@ The counting process must be displayed on the screen, step by step.
 
 function countTo (int $a, int $b = 10): void{
 
-    if($a == 0) {
+    if($a <= 0) {
         $a = 1;
-        echo "with 0 the loop wouldn't end, so we convert to 1\n";
+        echo "with 0 or less the loop wouldn't end, so we convert to 1\n";
     }
 
     for($i = $a; $i <= $b; $i+=$a){
