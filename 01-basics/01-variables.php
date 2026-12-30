@@ -15,5 +15,5 @@ echo "Name: ". ucwords(NAME).PHP_EOL.
      "Age: ".$age.PHP_EOL.
      "Height: ".$height.PHP_EOL.
      "City: ".$city.PHP_EOL.
-     "Is Male: ".$isMale.PHP_EOL;
-
+     "Is Male: ";
+     var_dump($isMale);
