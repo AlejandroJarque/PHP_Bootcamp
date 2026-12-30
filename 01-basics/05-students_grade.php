@@ -8,7 +8,7 @@ If the score is between 33% and 44%, the grade should be Third Division.
 If the score is less than 33%, the student fails.
 */ 
 
-function gradeBaseOnScore(float $score): void{
+function gradeBaseOnScore(int $score): void{
     if($score >= 60){
         echo "First Division";
     }elseif($score <= 59 && $score >= 45){
