@@ -23,4 +23,4 @@ foreach($newCities as $newCity) {
 }
 
 print_r($newCities);
-echo PHP_EOL."At the end there are ".count($cities)." cities".PHP_EOL;
+echo PHP_EOL."At the end there are ".count($newCities)." cities".PHP_EOL;
